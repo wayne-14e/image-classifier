@@ -1,0 +1,11 @@
+[project]
+name = "image-classifier"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python>=4.13.0.92",
+    "streamlit>=1.55.0",
+    "tensorflow>=2.21.0",
+]
